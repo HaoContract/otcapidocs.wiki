@@ -1,7 +1,7 @@
 该文档用于描述接口调用权限的申请及接口的具体描述信息
 
 ## [更新说明](https://github.com/HaoContract/neuotcapidocs/wiki/更新说明)
- - [2020-07-01](https://github.com/HaoContract/otcapidocs/wiki/更新说明#2020-07-01-重要更新广告定价及收益模式调整)
+ - [2020-07-01 重要更新：广告定价及收益模式调整](https://github.com/HaoContract/otcapidocs/wiki/更新说明#2020-07-01-重要更新广告定价及收益模式调整)
 
 ## [API Reference](https://github.com/HaoContract/neuotcapidocs/wiki/API-Reference)
 
