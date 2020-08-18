@@ -124,7 +124,9 @@
 
 |参数名|Required|数据类型|描述|默认值|取值范围|
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| phone | true | string | 手机号码，需要保持唯一 |
+| phone | true if without email/username | string | 手机号码（手机、邮箱、用户名3选1且需要保持唯一）|
+| email | true if without phone/username | string | 邮箱 （手机、邮箱、用户名3选1且需要保持唯一）|
+| username | true if without phone/email | string | 用户名（手机、邮箱、用户名3选1且需要保持唯一）|
 | amount | true | string | 出售量（usdt）|
 | legal_currency_id | false | int | 法币id | 1 | 1人民币、7台币 |
 | callback | true | string | 商户回调接口 |
