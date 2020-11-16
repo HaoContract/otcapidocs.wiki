@@ -81,7 +81,7 @@
 | account | true | string | 下单账号（手机/邮箱/用户名） |
 | cash_amount | float | string | 购买量（法币） |
 | price | true | float | 价格（法币） |
-| status | true | string | 状态 | 'ordered' - 已下单 <br> 'paid' - 已支付 <br> 'success' - 成功 <br> 'cancelled' - 已取消 |
+| status | true | string | 状态 | 'ordered' - 已下单； 'paid' - 已支付； 'success' - 成功； 'cancelled' - 已取消 |
 | created_at | true | datetime | 下单时间 |
 | updated_at | true | datetime | 更新时间 |
 | merchant_order_id | true | string | 商户订单id，需要保证唯一性 |
