@@ -203,7 +203,7 @@
 
 认购回调相应参数：
 |参数名|Required|数据类型|描述|取值范围|
-| ---- | ---- | ---- | ---- | ---- | ---- |
+| ---- | ---- | ---- | ---- | ---- |
 | order_id | true | string | 通道订单id |
 | merchant_order_id | true | string | 商户订单id |
 | status | true | string | 状态 | 'success' 成功（入金）<br> 'paid' 已支付（出金）|
